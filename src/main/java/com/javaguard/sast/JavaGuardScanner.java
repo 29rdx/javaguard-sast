@@ -17,7 +17,8 @@ public class JavaGuardScanner {
             new DeserializationRule(),
             new WeakCryptoRule(),
             new SecretsAndTlsRule(),
-            new PathTraversalRule()
+            new PathTraversalRule(),
+            new CommandInjectionRule()
         );
     }
 
